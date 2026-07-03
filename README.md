@@ -1,16 +1,21 @@
-## Hi there 👋
+👋 Hello, I'm Mat
 
-<!--
-**John-Mart-001/John-Mart-001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Linux • DevOps • Cloud • Homelab Enthusiast
 
-Here are some ideas to get you started:
+📍 Philippines
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Learning
+- Linux Administration
+- Networking
+- DevOps
+- AWS
+- Docker
+- Kubernetes
+- Ansible
+- Terraform
+
+Current Project
+🔐 Deploy a Secure Web Server
+
+Goal
+Become a DevOps / Cloud Engineer through hands-on projects.
