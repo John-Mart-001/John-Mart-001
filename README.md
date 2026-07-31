@@ -46,13 +46,11 @@ Become a DevOps / Cloud Engineer through hands-on projects.
 ### ✅ Completed
 
 - Secure Nginx Web Server (Debian 13)
-- Dockerized Website Deployment
-- Nginx Reverse Proxy & Load Balancer
+- Load Balancer
+- Jump Host + Ansible Infrastructure (Exploring Ansible)
 - CI/CD Pipeline with GitHub Actions (Self-Hosted Runner)
-- Git & GitHub Workflow
-- OpenProject For Deployment
+- OpenProject For Deployment 
 - Moodle For Deployment
-- Jump Host + Ansible Infrastructure
 
 ### 🚧 In Progress
 
